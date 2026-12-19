@@ -1,0 +1,33 @@
+{
+  "generatedAt": "2026-12-19T13:41:39.142Z",
+  "source": "www/data (Map001-060, CommonEvents, Troops), 我并非无所依归 v0.75a",
+  "checks": {
+    "rawEventPages": 1618,
+    "rawTextPages": 759,
+    "rawTextBlocks": 6791,
+    "rawDisplayLines": 13437,
+    "compiledTextPages": 759,
+    "compiledSayNodes": 6791,
+    "compiledChoiceNodes": 353,
+    "compiledFxNodes": 3075,
+    "missingTextPages": 0,
+    "missingMessageBlocks": 0,
+    "battleTextPages": 83,
+    "noTextCgClips": 19,
+    "characterVolumePages": 291,
+    "otherDialoguePages": 487,
+    "totalPlayableEntries": 778,
+    "unreachableEntries": 0,
+    "strictCgOrFootReferences": 331,
+    "missingShowPictureReferences": 0,
+    "mapBackdrops": 586,
+    "battleBackdrops": 7,
+    "icons": 5
+  },
+  "notes": [
+    "核对方法：重新从原始 Map/CommonEvents/Troops 统计 101(ShowText) 后的 401 文本行，与归档 / compiled scripts 逐项对比。",
+    "“其他对话”收录不归属于 24 位主要人物的 487 篇文本剧情；它使全部文本页在首页可达。",
+    "19 段无对白 CG 演出来自上一版被“有文字页”筛选遗漏的图片事件页。",
+    "当前仍按原指令顺序展开 111 条件分支，未读取存档状态；label/jump 未还原。"
+  ]
+}
